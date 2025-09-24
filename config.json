@@ -1,0 +1,25 @@
+{
+  "nmea": { "emitInvalid": false },
+  "reconnect": {
+    "initialDelayMs": 1000,
+    "maxDelayMs": 30000,
+    "multiplier": 2.0,
+    "jitterMs": 250
+  },
+  "socket": {
+    "receiveTimeoutMs": 3000,
+    "sendTimeoutMs": 3000,
+    "bufferSize": 16384,
+    "localAddress": "0.0.0.0",
+    "multicastGroup": null
+  },
+  "devices": [
+    {
+      "name": "TEST1",
+      "host": null,
+      "port": 8110,
+      "serviceIntervalMs": 1000,
+      "heartbeatTimeoutMs": 5000
+    }
+  ]
+}
